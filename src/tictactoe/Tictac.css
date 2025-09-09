@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    background-color: rgb(4, 4, 29);
+    color: white;
+    font-family: sans-serif;
+}
+
+.winning-square {
+  border: 4px solid green; /* Green line to highlight the winning combination */
+  background-color: rgba(0, 255, 0, 0.2); /* Light green background */
+}
